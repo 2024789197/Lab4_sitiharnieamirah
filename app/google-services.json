@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "89094172610",
+    "project_id": "lab4-sitiharnieamirah-32be8",
+    "storage_bucket": "lab4-sitiharnieamirah-32be8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:89094172610:android:e8ee56002a5cf44106f05b",
+        "android_client_info": {
+          "package_name": "com.example.lab4_sitiharnieamirah"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwPcIYRA4oUHxA_FIInB4FjXqxMyXtSMc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
